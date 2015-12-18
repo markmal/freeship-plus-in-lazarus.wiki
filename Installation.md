@@ -9,8 +9,8 @@ Currently only Debian package is supported.
 3.b To install it into system space run _sudo ./install-system.sh_ 
 
 **Uninstallation of FreeShip that has been installed from ZIP**
-a. To uninstall it from user space `cd $HOME/FreeShip; ./uninstall-user.sh'
-b. To uninstall it from system space `cd /usr/share/FreeShip; sudo ./uninstall-system.sh'
+a. To uninstall it from user space _cd $HOME/FreeShip; ./uninstall-user.sh_
+b. To uninstall it from system space _cd /usr/share/FreeShip; sudo ./uninstall-system.sh_
 
 **Installation from Debian package** 
 run _sudo dpkg -i freeship_<***>.deb_
