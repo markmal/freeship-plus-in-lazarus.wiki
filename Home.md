@@ -1,0 +1,3 @@
+**Welcome to the freeship-plus-in-lazarus wiki!**
+
+FREE!ship Plus in Lazarus is further development of the FREE!ship Plus (by http://www.hydronship.net ) Windows program with free source code FREE!ship v3.x under license GNU GPL. This FREE!ship Plus application is migrated into free open source Lazarus / Free Pascal environment to promote further development in various platforms and for various platforms (OS and architectures).
