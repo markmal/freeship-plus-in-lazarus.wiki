@@ -5,8 +5,8 @@ Currently only Debian package is supported.
 1. Create temporary directory
 2. Copy _FreeShip*.zip_ file into it and unzip it.
 3. You can install FreeShip into user space (your home) or into system space to be shared by multiple users.
-3.a To install it into user space run _./install-user.sh_
-3.b To install it into system space run _sudo ./install-system.sh_
+3.a To install it into user space run _./install-user.sh_ 
+3.b To install it into system space run _sudo ./install-system.sh_ 
 
 **Uninstallation of FreeShip that has been installed from ZIP**
 a. To uninstall it from user space `cd $HOME/FreeShip; ./uninstall-user.sh'
