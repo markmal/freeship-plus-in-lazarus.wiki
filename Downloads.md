@@ -1,0 +1,1 @@
+[Full JSON](https://api.github.com/repos/markmal/freeship-plus-in-lazarus/releases)
